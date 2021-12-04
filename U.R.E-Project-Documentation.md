@@ -3,4 +3,3 @@ We are Jhon Alejandro Delgado and Nuria Díaz students of an egineer in software
 
 Here we are going to document all the development of our robot. 
 
-
