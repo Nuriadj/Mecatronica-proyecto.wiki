@@ -20,7 +20,7 @@ Version 1:
 Version 2:
 ![](https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/my_arm_v2.png)
 
-- Changes to make some of the piezes lighter.
+- Changes to make some of the piezes to make them lighter.
 
 Version 3:
 ![](https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/my_arm_v3.png)
