@@ -15,14 +15,22 @@ The design of this component passed through multiple version until we get the fi
 Version 1:
 ![](https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/my_arm_v1.png)
 
+- First version with all the arm components complete in 3D design.
+
 Version 2:
 ![](https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/my_arm_v2.png)
+
+- Changes to make some of the piezes lighter.
 
 Version 3:
 ![](https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/my_arm_v3.png)
 
+- Better design for the center pieze of the arm.
+
 Version 4:
 ![](https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/my_arm_v4.png)
+
+- Making semi circle space to put though the wires that are needed for the gripper.
 
 Final one:
 #### Laser
