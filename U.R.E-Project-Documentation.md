@@ -20,12 +20,12 @@ Version 1:
 Version 2:
 ![](https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/my_arm_v2.png)
 
-- Changes to make some of the piezes to make them lighter.
+- Changes to make some of the pieces to make them lighter.
 
 Version 3:
 ![](https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/my_arm_v3.png)
 
-- Better design for the center pieze of the arm.
+- Better design for the center piece of the arm.
 
 Version 4:
 ![](https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/my_arm_v4.png)
