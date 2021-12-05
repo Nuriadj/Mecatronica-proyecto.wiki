@@ -11,6 +11,8 @@ Here we are going to document all the development of our robot.
 We design our robotic arm basing on the desing of the project MeArm. It has three degrees of freedom, controlled by the joystick. 
 For the movement we use Nema motors.
 The design of this component passed through multiple version until we get the final one.
+
+![](https://github.com/Nuriadj/Mecatronica-proyecto/bitacora/my_arm_v1.png)
 #### Laser
 #### Chassis
 ## Software
