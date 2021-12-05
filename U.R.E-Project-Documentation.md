@@ -8,6 +8,7 @@ Here we are going to document all the development of our robot.
 ### Electronic Devices
 ### Components
 #### MeArm
+We design our robotic arm basing on the desing of the project MeArm.
 #### Láser
 #### Chassis
 ## Software
