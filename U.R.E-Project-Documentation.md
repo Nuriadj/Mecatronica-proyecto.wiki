@@ -30,7 +30,7 @@ Version 3:
 Version 4:
 ![](https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/my_arm_v4.png)
 
-- Making semi circle space to put though the wires that are needed for the gripper.
+- Making pipes along the arm to put through them the wires that are needed for the gripper.
 
 Final one:
 #### Laser
