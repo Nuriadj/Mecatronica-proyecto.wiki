@@ -8,7 +8,9 @@ Here we are going to document all the development of our robot.
 ### Electronic Devices
 ### Components
 #### MeArm
-We design our robotic arm basing on the desing of the project MeArm.
+We design our robotic arm basing on the desing of the project MeArm. It has three degrees of freedom, controlled by the joystick. 
+For the movement we use Nema motors.
+The design of this component pass through multiple version until we get the final one.
 #### Laser
 #### Chassis
 ## Software
