@@ -65,6 +65,18 @@ Initialy we contemplate the option of make a robot with four wheels.
   
 ![](https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/chasis_aabajo.png)  
   
-But we realize that we can make it easier if instead four wheels we use two, we don't really need necesary four wheels it to make stable. Also it will be more eficient if we use only two, we will consum half and will be easier to make the control for two wheels rather than four.
+But we realize that we can make it easier if instead four wheels we use two, we don't really need necesary four wheels it to make stable. Also it will be more eficient if we use only two, we will consum half and will be easier to make the control for two wheels rather than four.  
+  
+![](https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/abajo_chasis_v2.png)  
+  
+It will have two levels. The lower level contains al the electronic devices. In the upper one holds the arm.  
+So we have to decide how to join both levels. We design some options:  
+  
+![](https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/opcion_union_chasis.png)  
+  
+![](https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/opcion_union_chasis2.png)  
+  
+But finally we opted for the following design:  
+
 ## Software
 # Final Result
