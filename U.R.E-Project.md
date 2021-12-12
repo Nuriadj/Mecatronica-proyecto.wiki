@@ -1,9 +1,9 @@
 Welcome to the Universal Robotic Education project for the subject of Mechatronic.
 We are Jhon Alejandro Delgado and Nuria Díaz students of an egineer in software robotics from the Rey Juan Carlos university.
 
-Here we are going to document all the development of our robot. 
+Here we you would have all the information about our robot URE 1. 
 
-We have created a teleoperate robot whose movement can be controlled by external commands. It also has an arm that will allow it to do pick and place operations, this arm is controlled by a joystick.
+We have created a teleoperate robot whose movement can be controlled by external commands. It has an arm that will allow it to do pick and place operations.
 
 # Development
 ## Hardware
