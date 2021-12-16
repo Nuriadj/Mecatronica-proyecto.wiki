@@ -1,6 +1,7 @@
 <img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/Wiki/MeArm.gif">  
 <br/><br/><br/>
 We want our design to be as complete as posible so we thought that implement a robotic arm on it would make it able to do more kind of task. It would expand the amount of aplications this robot can be programmed to do. Also we had in mind that this arm has to be really simple so it could be an appropiate way of iniciating in the world of robotics arms.  
+<br/><br/>
   
 With all this in mind, we decide to design our robotic arm basing on the desing of the project MeArm. Which structure is simple to design, having only two degrees of freedom. Also we learn about it in [class](https://github.com/myTeachingURJC/Mecatronica/wiki/S3:-Estructuras-mec%C3%A1nicas-(II)) this arm and the teacher provide us a version in freecad that allow us to have a deeper look into this arm.  
 
