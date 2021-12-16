@@ -29,36 +29,6 @@ Characterisitcs:
   
 With the joystick we can give orders to the arm.
 ### Components
-#### MeArm
-We design our robotic arm basing on the desing of the project MeArm. It has three degrees of freedom, controlled by the joystick. 
-For the movement we use Nema motors.
-The design of this component passed through multiple versions until we get the final one.
-
-Version 1:  
-<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/my_arm_v1.png" width="800">  
-  
-
-- First version with all the arm components complete in 3D design.
-
-Version 2:  
-<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/my_arm_v2.png" width="800">  
-  
-
-- Changes to make some of the pieces to make them lighter.
-
-Version 3:  
-<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/my_arm_v3.png" width="800"> 
-  
-
-- Better design for the center piece of the arm.
-
-Version 4:  
-<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/my_arm_v4.png" width="800">  
-  
-
-- Making pipes along the arm to put through them the wires that are needed for the gripper.
-
-Final one:
 #### Laser
 #### Chassis
 Initialy we contemplate the option of make a robot with four wheels.  
