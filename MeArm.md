@@ -2,7 +2,7 @@
 <br/><br/><br/>
 We want our design to be as complete as posible so we thought that implement a robotic arm on it would make it able to do more kind of task. It would expand the amount of aplications this robot can be programmed to do. Also we had in mind that this arm has to be really simple so it could be an appropiate way of iniciating in the world of robotics arms.  
 
-With all this in mind, we decide to design our robotic arm basing on the desing of the project MeArm. Which structure is simple to design, having only two degrees of freedom.  
+With all this in mind, we decide to design our robotic arm basing on the desing of the project MeArm. Which structure is simple to design, having only two degrees of freedom. Also we learn about it in [class](https://github.com/myTeachingURJC/Mecatronica/wiki/S3:-Estructuras-mec%C3%A1nicas-(II)) this arm and the teacher provide us a version in freecad that allow us to have a deeper look into this arm.  
 
 But we made some changes to this design to make it more complete.  
 * Our robot would have three degrees of freedom, which is the normal number of degrees in small arms.  
@@ -43,7 +43,7 @@ Final one:
 
 # Gripper 3D Design  
   
-For the gripper we start making a parallel one. The reason of this is that our teacher Obijuan taught us about them, so before doing our owns we triedy to replicate the one we saw in class.  
+For the gripper we start making a parallel one. The reason of this is that our teacher, [Obijuan](https://github.com/Obijuan) taught us about [them](https://github.com/myTeachingURJC/Mecatronica/wiki/S3:-Estructuras-mec%C3%A1nicas-(II)), so before doing our owns we triedy to replicate the one we saw in class.  
    
 This was the first version:  
 <img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/pinza-v1.png" width="800">  
