@@ -52,7 +52,7 @@ This was the first version:
 It didn't turn out as well as we want. It had some errors:  
 - The union between the finger and the gear wasn't parallel.  
 - That union doesn't have to exist, it must be a unique pieze with the fingers.
-- The part of the finger that joins with the union pieze wastoo thing so it ended up breaking.
+- The part of the finger that joins with the union pieze was too thin so it ended up breaking.
 - The gripper wasn't parallel!
   
   
