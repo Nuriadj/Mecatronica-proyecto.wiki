@@ -44,7 +44,7 @@ Final one:
 
 # Gripper 3D Design  
   
-For the gripper we start making a parallel one. The reason of this is that our teacher, [Obijuan](https://github.com/Obijuan) taught us about [them](https://github.com/myTeachingURJC/Mecatronica/wiki/S3:-Estructuras-mec%C3%A1nicas-(II)), so before doing our owns we triedy to replicate the one we saw in class.  
+For the gripper we start making a parallel one. The reason of this is that our teacher, [Obijuan](https://github.com/Obijuan) taught us about [them](https://github.com/myTeachingURJC/Mecatronica/wiki/S3:-Estructuras-mec%C3%A1nicas-(II)), so before doing our owns we tried to replicate the one we saw in class.  
    
 This was the first version:  
 <img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/pinza-v1.png" width="800">  
