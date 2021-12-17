@@ -40,7 +40,11 @@ Version 4:
 
 - Making pipes along the arm to put through them the wires that are needed for the gripper.
 
-Final one:
+Final one:  
+  
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/final_mearm.png" width="800"> 
+  
+  
 
 # Gripper 3D Design  
   
@@ -64,3 +68,10 @@ We were able to make a best one:
 <img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/Wiki/v2_pinza.gif" width="300">  
 <br/><br/>
 As you can see it didn't open perfectly parallel but we were happy with the result. And more important now we were prepared to design our own grippers.  
+  
+We started designing an optimized parallel gripper:  
+  
+  
+Then two make an other example of gripper for other applicaton, we designed a paletizer gripper:  
+  
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/paletizadora.png" width="800">
