@@ -1,72 +1,85 @@
 <img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/Wiki/MeArm.gif">  
 <br/><br/><br/>
-We want our design to be as complete as posible so we thought that implement a robotic arm on it would make it able to do more kind of task. It would expand the amount of aplications this robot can be programmed to do. Also we had in mind that this arm has to be really simple so it could be an appropiate way of iniciating in the world of robotics arms.  
+We want our design to be as complete as posible so we thought that implement a robotic arm on it would make it able to do more kind of tasks. It would expand the amount of aplications this robot can be programmed to do.  Also we had in mind that this arm has to be really simple so it could be an appropiate way of iniciating in the world of robotics arms.  
 <br/><br/>
   
-With all this in mind, we decide to design our robotic arm basing on the desing of the project MeArm. Which structure is simple to design, having only two degrees of freedom. Also we learn about it in [class](https://github.com/myTeachingURJC/Mecatronica/wiki/S3:-Estructuras-mec%C3%A1nicas-(II)) and the teacher provide us a version in freecad that allow us to have a deeper look into this arm.  
+With all this in mind, we decide to design our robotic arm basing on the desing of the project MeArm. Which structure is simple to design, having only two degrees of freedom. Also we learn about it in [class](https://github.com/myTeachingURJC/Mecatronica/wiki/S3:-Estructuras-mec%C3%A1nicas-(II)) and the teacher provide us a version in freecad that allow us to have a deeper look into this arm.
 
-But we made some changes to this design to make it more complete.  
+But we made some changes to this design to make it more complete.
 * Our robot would have three degrees of freedom, which is the normal number of degrees in small arms.  
 * Also we would design our own grippers, more robust and efficients.  
-* And last but not least, the hole arm can be controlled by a joystick so we give the chance to the user to teleoperate the arm or programm it!.   
-  
+* And last but not least, the hole arm can be controlled by a joystick so we give the chance to the user to teleoperate the arm or programm it!.
+
 The movement of the arm is done by three Nemas motors. This are steppers motors that allow more precise movements and gives to the arm a more robust behaviour.  
   
 The design of this arm passed through multiple versions until we get the final one. Let's check some of this versions:  
   
 # Arm 3D Design  
+   
+1 Version:  
   
-Version 1:  
-<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/my_arm_v1.png" width="800">  
-  
-
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/my_arm_v1.png" width="800">   
+   
+   
 - First version with all the arm components complete in 3D design.
+<br>
 
-Version 2:  
-<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/my_arm_v2.png" width="800">  
-  
+2 Version:  
+   
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/my_arm_v2.png" width="800">   
+   
+   
+- Changes to make some of the pieces to make them lighter.   
+<br>
 
-- Changes to make some of the pieces to make them lighter.
+3 Version:  
+ 
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/my_arm_v3.png" width="800">   
+   
+   
+- Better design for the center piece of the arm.   
+<br>
 
-Version 3:  
-<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/my_arm_v3.png" width="800"> 
-  
+4 Version:  
+ 
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/my_arm_v4.png" width="800">   
+   
+   
+- Making pipes along the arm to put through them the wires that are needed for the gripper.   
+<br>
 
-- Better design for the center piece of the arm.
+Final one:   
+   
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/final_mearm.png" width="800">   
+   
+   
+- We made a base for the arm.   
+- Change somethings to make the 3D printing easier. For example the part which connect the left nema to the arm was modified to make it smaller.
 
-Version 4:  
-<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/my_arm_v4.png" width="800">  
-  
+Here we leave you the .stl file so you can have a look on it.
 
-- Making pipes along the arm to put through them the wires that are needed for the gripper.
-
-Final one:  
-  
-<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/final_mearm.png" width="800"> 
-  
-  
-
+<br/><br/><br/>
 # Gripper 3D Design  
   
-For the gripper we start making a parallel one. The reason of this is that our teacher, [Obijuan](https://github.com/Obijuan) taught us about [them](https://github.com/myTeachingURJC/Mecatronica/wiki/S3:-Estructuras-mec%C3%A1nicas-(II)), so before doing our owns we tried to replicate the one we saw in class.  
+For the gripper we start making a really simple version of a parallel one. The reason of this is that our teacher, [Obijuan](https://github.com/Obijuan) taught us about [them](https://github.com/myTeachingURJC/Mecatronica/wiki/S3:-Estructuras-mec%C3%A1nicas-(II)), so before doing our owns we tried to replicate the one we saw in class.  
    
 This was the first version:  
-<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/pinza-v1.png" width="800">  
-<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/v1_pinza.gif" width="300">  
  
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/pinza-v1.png" width="800">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/v1_pinza.gif" height="360">  
+  
 It didn't turn out as well as we want. It had some errors:  
 - The union between the finger and the gear wasn't parallel.  
-- That union doesn't have to exist, it must be a unique pieze with the fingers.
-- The part of the finger that joins with the union pieze was too thin so it ended up breaking.
-- The gripper wasn't parallel!
-  
+- That union doesn't have to exist, it must be a unique pieze with the fingers.  
+- The part of the finger that joins with the union pieze was too thin so it ended up breaking.  
+- The gripper wasn't parallel!  
+<br>
   
 We were able to make a best one:  
   
-<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/pinza-v2.png" width="800">  
-<br/><br/>
-<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/Wiki/v2_pinza.gif" width="300">  
-<br/><br/>
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/pinza-v2.png" width="800">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/Wiki/v2_pinza.gif" height="330">  
+<br/>
 As you can see it didn't open perfectly parallel but we were happy with the result. And more important now we were prepared to design our own grippers.  
   
 We started designing an optimized parallel gripper:  
