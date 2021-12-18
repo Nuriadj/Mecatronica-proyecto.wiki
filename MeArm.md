@@ -10,11 +10,10 @@ But we made some changes to this design to make it more complete.
 * Also we would design our own grippers, more robust and efficients.  
 * And last but not least, the hole arm can be controlled by a joystick so we give the chance to the user to teleoperate the arm or programm it!.
 
-The movement of the arm is done by three Nemas motors. This are steppers motors that allow more precise movements and gives to the arm a more robust behaviour.  
-  
-The design of this arm passed through multiple versions until we get the final one. Let's check some of this versions:  
+The movement of the arm is done by three Nemas motors. This are steppers motors that allow more precise movements and gives to the arm a more robust behaviour.   
   
 # Arm 3D Design  
+The design of this arm passed through multiple versions until we get the final one. Let's check some of this versions: 
    
 1 Version:  
   
