@@ -1,5 +1,5 @@
 Welcome to the Universal Robotic Education project for the subject of Mechatronic.
-We are Jhon Alejandro Delgado and Nuria Díaz students of an egineer in software robotics from the Rey Juan Carlos university.
+We are [Jhon Alejandro Delgado](https://github.com/JhonDL) and [Nuria Díaz](https://github.com/Nuriadj) students of an egineer in software robotics from the Rey Juan Carlos university.
 
 Here we you would have all the information about our robot URE 1. 
 
