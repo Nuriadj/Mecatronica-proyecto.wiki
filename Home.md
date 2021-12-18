@@ -1,3 +1,8 @@
+<p align="center">
+<img align="center" src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/Wiki/U.gif" width="800">
+</p>
+<br><br>
+
 Welcome to the Universal Robotic Education project for the subject of Mechatronic.
 We are [Jhon Alejandro Delgado](https://github.com/JhonDL) and [Nuria Díaz](https://github.com/Nuriadj) students of an egineer in software robotics from the Rey Juan Carlos university.
 
