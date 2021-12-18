@@ -80,7 +80,9 @@ We were able to make a best one:
 <img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/pinza-v2.png" width="800">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/Wiki/v2_pinza.gif" height="330">  
 <br/>
-As you can see it didn't open perfectly parallel but we were happy with the result. And more important now we were prepared to design our own grippers.  
+As you can see it didn't open perfectly parallel but we were happy with the result. And more important now we were prepared to design our own grippers. 
+
+[Parallel_gripper.stl](https://github.com/Nuriadj/Mecatronica-proyecto/tree/main/Designs/Components/pinza/pinza%20stl)
   
 We started designing an optimized parallel gripper:  
   
