@@ -65,8 +65,9 @@ For the gripper we start making a really simple version of a parallel one. The r
    
 This was the first version:  
  
-<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/pinza-v1.png" width="800">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/v1_pinza.gif" height="360">  
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/pinza-v1.png" width="800">  
+<br>
+<center><img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/v1_pinza.gif" height="450"></center>  
   
 It didn't turn out as well as we want. It had some errors:  
 - The union between the finger and the gear wasn't parallel.  
@@ -77,9 +78,10 @@ It didn't turn out as well as we want. It had some errors:
   
 We were able to make a best one:  
   
-<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/pinza-v2.png" width="800">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/Wiki/v2_pinza.gif" height="330">  
-<br/>
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/pinza-v2.png" width="800">  
+<br>
+<center><img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/Wiki/v2_pinza.gif" height="450"></center>  
+<br>
 As you can see it didn't open perfectly parallel but we were happy with the result. And more important now we were prepared to design our own grippers. 
 
 [Parallel_gripper.stl](https://github.com/Nuriadj/Mecatronica-proyecto/tree/main/Designs/Components/pinza/pinza%20stl)
