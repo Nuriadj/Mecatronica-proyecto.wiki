@@ -9,3 +9,5 @@ We are [Jhon Alejandro Delgado](https://github.com/JhonDL) and [Nuria Díaz](htt
 Here we you would have all the information about our robot URE 1. 
 
 We have created a teleoperate robot whose movement can be controlled by external commands. It has an arm that will allow it to do pick and place operations.
+
+Link to the presentation of our robot, [URE 1](https://prezi.com/view/Bm3cqDeb2vrk12BJ2zVs/)
