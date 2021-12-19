@@ -54,6 +54,7 @@ Final one:
    
 - We made a base for the arm.   
 - Change somethings to make the 3D printing easier. For example the part which connect the left nema to the arm was modified to make it smaller.
+- We also edited the base to make an easy way to mount the arm on the chassis.
 
 Here we leave you the .stl file so you can have a look on it.
 
