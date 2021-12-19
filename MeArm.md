@@ -58,6 +58,13 @@ Final one:
 
 Here we leave you the .stl file so you can have a look on it.
 
+## Assembly
+Now that we have a finale version, let's explain how to assemble the arm once you have printed it.
+
+**Step 1**
+
+Fit the left nema into the base and fasten it to the base with screws.
+
 <br/><br/><br/>
 # Gripper 3D Design  
   
