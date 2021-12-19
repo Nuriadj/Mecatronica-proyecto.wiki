@@ -59,11 +59,106 @@ Final one:
 Here we leave you the .stl file so you can have a look on it.
 
 ## Assembly
+(image of all the components and its numeration, list of all the screw-nuts necesary)  
 Now that we have a finale version, let's explain how to assemble the arm once you have printed it.
 
 **Step 1**
 
+Need:
+* Nema motor
+* Arm base
+* 4 Screws of
+
 Fit the left nema into the base and fasten it to the base with screws.
+
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/explain_assemble_meArm/montaje_arm_1_exp.png" width="800">
+
+
+**Step 2**
+
+Need:
+* Stick number 1 (Center stick).
+
+Fit into the Nema the front center stick.
+
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/explain_assemble_meArm/montaje_arm_2_exp.png" width="500">
+
+**Step 3**
+
+Need:
+* Nema motor
+* Stick number 6 (Right motor stick).
+* 4 Screws of
+
+Fit the right motor stick to the Nema through the base. And screw the base to the nema, as you can see in the below pictures.
+
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/explain_assemble_meArm/montaje_arm_3_exp.png" width="500">
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/explain_assemble_meArm/montaje_arm_3_1_exp.png" width="600">
+
+**Step 4**
+
+Need:
+* Stick number 2 (Left stick).
+* 1 Screw of
+* 1 Nut of
+
+Join the new component by means of the screw mentioned in part Need.
+
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/explain_assemble_meArm/montaje_arm_4_exp.png" width="500">
+
+**Step 5**
+
+Need:
+
+* Stick number 3 (Triangle stick).
+* 2 Screws of
+* 2 Nuts of
+
+Join the stick with the shape of a triangle to the center stick and the left stick needed in the step 4 as you can see below.
+
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/explain_assemble_meArm/montaje_arm_5_exp.png" width="500">
+
+**Step 6**
+
+Need:
+
+* Stick number 4 (Large center stick).
+* 1 Screw
+* 1 Nut
+
+Set the large center stick between the two tiny arms of the center stick. Swcrew all with ____.
+
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/explain_assemble_meArm/montaje_arm_6_exp.png" width="500">
+
+**Step 7**
+
+Need:
+
+* Stick number 5 (Left top stick).
+* 1 Screw of
+* 1 Nut of
+
+Screw the new component to the arm. Make sure it is positioned in the inner part of the triangle stick, same as the center stick is joined to the triangle stick.
+
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/explain_assemble_meArm/montaje_arm_7_exp.png" width="500">
+
+**Step 8**
+
+Need:
+
+* Stick number 7 (Right stick).
+* 2 Screws of
+* 2 Nuts of
+
+Attach the last missing component.
+
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/explain_assemble_meArm/montaje_arm_8_exp.png" width="500">   
+   
+   
+
+**Final Result**
+
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/explain_assemble_meArm/final_result.png" width="800">
 
 <br/><br/><br/>
 # Gripper 3D Design  
@@ -99,3 +194,5 @@ We started designing an optimized parallel gripper:
 Then two make an other example of gripper for other applicaton, we designed a paletizer gripper:  
   
 <img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/paletizadora.png" width="800">
+
+## Assembly
