@@ -196,3 +196,28 @@ Then two make an other example of gripper for other applicaton, we designed a pa
 <img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/paletizadora.png" width="800">
 
 ## Assembly
+(image of all components numerates, and list the screw, nut and motor necesary).
+
+Let's assemble the paletizer gripper.
+
+**Step 1**
+
+Need:
+
+* Gripper base.
+* Left gear.
+* Right gear.
+* Servo actuator arm.
+* 1 Screw of 5mm and Ø 4mm 
+* 1 Screw of 
+* 1 Nut of
+
+Fit the join actuator arm into the left gear. Screw the right gear into the gripper base, as you can see in the image (the screw is represented as the cylinder you can see).
+
+
+
+**Steep 2**
+
+Need:
+
+Screw the actuator arm we joined in the last step to the motor. Fix the motor to the base as you can see below.
