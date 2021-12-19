@@ -214,10 +214,24 @@ Need:
 
 Fit the join actuator arm into the left gear. Screw the right gear into the gripper base, as you can see in the image (the screw is represented as the cylinder you can see).
 
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/explain_assemble_meArm/montaje_pinza_1_exp.png" width="500">
 
 
-**Steep 2**
+
+**Step 2**
 
 Need:
 
 Screw the actuator arm we joined in the last step to the motor. Fix the motor to the base as you can see below.
+
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/explain_assemble_meArm/montaje_pinza_2_exp.png" width="500">
+
+**Step 3**
+
+Need:
+
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/explain_assemble_meArm/montaje_pinza_3_exp.png" width="500">
+
+**Final Result**
+
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/pinza_final.png" width="700">
