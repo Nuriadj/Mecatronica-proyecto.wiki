@@ -6,7 +6,7 @@ We want our design to be as complete as posible so we thought that implement a r
 With all this in mind, we decide to design our robotic arm basing on the desing of the project MeArm. Which structure is simple to design, having only two degrees of freedom. Also we learn about it in [class](https://github.com/myTeachingURJC/Mecatronica/wiki/S3:-Estructuras-mec%C3%A1nicas-(II)) and the teacher provide us a version in freecad that allow us to have a deeper look into this arm.
 
 But we made some changes to this design to make it more complete.
-* Our robot would have three degrees of freedom, which is the normal number of degrees in small arms.  
+* Our robot would have two degrees of freedom, which is a good number of degrees in an arm of this dimensions.  
 * Also we would design our own grippers, more robust and efficients.  
 * And last but not least, the hole arm can be controlled by a joystick so we give the chance to the user to teleoperate the arm or programm it!.
 
@@ -235,3 +235,34 @@ Need:
 **Final Result**
 
 <img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/pinza_final.png" width="700">
+
+## Hardware
+
+For the arm we had differents components that make posible the movement of this component. Let's check each one:
+
+**Nema**
+
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/hardware/nema.jpeg">
+
+<br>
+
+We use exactly two Nema motors for the movement of the arm. This are motors step by step which provides a high precision and robustness, which was one of the reasons to use them. Other reason was that we already had three of them so we don't have to expend money in motors for the arm.
+
+Characteristics:
+
+
+**Micro Servo**
+
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/hardware/micro_servo.jpg" width= 200>
+
+Is in charge of moving the paletizer gripper to open and close it.
+
+Characteristics:
+
+**Joystick**
+
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/hardware/joystick.jpeg">
+
+This component will allow us to be able to control the robot movements.
+
+Characteristics
