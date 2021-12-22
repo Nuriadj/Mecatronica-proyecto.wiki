@@ -246,23 +246,49 @@ For the arm we had differents components that make posible the movement of this 
 
 <br>
 
-We use exactly two Nema motors for the movement of the arm. This are motors step by step which provides a high precision and robustness, which was one of the reasons to use them. Other reason was that we already had three of them so we don't have to expend money in motors for the arm.
+We use exactly two Nema 17 motors for the movement of the arm. This are motors step by step which provides a high precision and robustness, which was one of the reasons to use them. Other reason was that we already had three of them so we don't have to expend money in motors for the arm.
 
-Characteristics:
+|Characteristics | |
+|--------|-------|
+|Weight | 350 gr |
+|Steps per lap | 200 |
+|Step angle | 1.8º |
 
-
-**Micro Servo**
+<br><br>
+**Micro Servo MG90S**
 
 <img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/hardware/micro_servo.jpg" width= 200>
 
 Is in charge of moving the paletizer gripper to open and close it.
 
-Characteristics:
+|Characteristics | |
+|--------|-------|
+|Weight | 13.4 gr |
+|Power supply | 4.8-6V DC |
+|Velocity with 4.8V | 0.1sec - 60º |
+|Velocity with 6V | 0.08sec - 60º |
 
+<br><br>
 **Joystick**
 
 <img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/hardware/joystick.jpeg">
 
 This component will allow us to be able to control the robot movements.
 
-Characteristics
+|Characteristics |
+|--------|
+|2-Axis joystick |
+|4 large buttons |
+|2 small buttons |
+|Bluetooth |
+|I2C interface |
+|Power sitch to switch between 3.3 and 5V|
+
+<br><br>
+**Fpga**
+
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/hardware/fpga.png" width=200>
+
+**Esp 32**
+
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/hardware/esp32.png" width=200>
