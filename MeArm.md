@@ -159,7 +159,7 @@ Attach the last missing component.
 
 **Final Result**
 
-<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/explain_assemble_meArm/final_result.png" width="800">
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/final_result.png" width="800">
 
 <br/><br/><br/>
 # Gripper 3D Design  
