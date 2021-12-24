@@ -59,7 +59,8 @@ Final one:
 Here we leave you the .stl file so you can have a look on it.
 
 ## Assembly
-(image of all the components and its numeration, list of all the screw-nuts necesary)  
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/despiece_arm.png" width="800">  
+
 Now that we have a finale version, let's explain how to assemble the arm once you have printed it.
 
 **Step 1**
@@ -188,15 +189,17 @@ As you can see it didn't open perfectly parallel but we were happy with the resu
 
 [Parallel_gripper.stl](https://github.com/Nuriadj/Mecatronica-proyecto/tree/main/Designs/Components/pinza/pinza%20stl)
   
-We started designing an optimized parallel gripper:  
-  
-  
+We started designing an optimized parallel gripper which ends in this design:  
+<br><br>
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/pinza_paralela_final.png" width="800">  
+<br><br>
+
 Then two make an other example of gripper for other applicaton, we designed a paletizer gripper:  
-  
+<br>
 <img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/paletizadora.png" width="800">
 
 ## Assembly
-(image of all components numerates, and list the screw, nut and motor necesary).
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/despiece_gripper_exp.png" width="400">
 
 Let's assemble the paletizer gripper.
 
@@ -229,6 +232,10 @@ Screw the actuator arm we joined in the last step to the motor. Fix the motor to
 **Step 3**
 
 Need:
+
+* Flange pieze.
+* 2 Screws of
+* 2 Nuts of
 
 <img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/explain_assemble_meArm/montaje_pinza_3_exp.png" width="500">
 
@@ -289,6 +296,46 @@ This component will allow us to be able to control the robot movements.
 
 <img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/hardware/fpga.png" width=200>
 
+|Characteristics|
+|----------------|
+|Open hardware|
+|Same pins as Arduino Uno|
+|Compatible with Icestudio|
+|20 Input pins|
+|8 LED|
+|2 Buttons of general propouse|
+
+<br><br>
 **Esp 32**
 
 <img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/hardware/esp32.png" width=200>
+
+|Characteristics|
+|----------------|
+|Wi-FI / Bluetooth|
+|34 GPIO |
+| I2C|
+|SPI|
+
+## Software
+
+## Final Result
+
+Finally here is our MeArm! After struggleing with the design, the components and the software we have complete the arm.
+
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/robot_images/brazo_completo.JPG" width="500">
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/robot_images/brazo_completo2.JPG" width="500">
+<img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/robot_images/pinza.JPG" width="400">
+<br><br>
+video of the result:
+
+As you can see in the video it's behaviour is not the best and has some errors. Anyway we were able to get a final complete result it which we learn so much.
+
+**Future Corrections**
+
+We have finish the development of our arm but we know it is not perfect. Here we leave you some aspects we should improve in the future:
+
+* Make bigger the tubes from the left side of the ar to truely hold the wires.
+* Ther arm has some difficulties to get up with only its own weight.
+* Finish the parallel gripper.
+*
