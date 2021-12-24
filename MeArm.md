@@ -243,7 +243,7 @@ Need:
 
 <img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/pinza_final.png" width="700">
 
-## Hardware
+# Hardware
 
 For the arm we had differents components that make posible the movement of this component. Let's check each one:
 
@@ -317,9 +317,9 @@ This component will allow us to be able to control the robot movements.
 | I2C|
 |SPI|
 
-## Software
+# Software
 
-## Final Result
+# Final Result
 
 Finally here is our MeArm! After struggleing with the design, the components and the software we have complete the arm.
 
