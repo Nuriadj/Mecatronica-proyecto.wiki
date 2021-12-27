@@ -72,22 +72,58 @@ But then we decided to make our owns:
 
 <img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/hardware/micro_servo_n20.jpg" width=300> 
 
+The micro servo N 20 with 60 rpm is responsible of moving the two motorized wheels. It provides a huge force to the wheels.
+
+|Characteristics|
+|----------------|
+|High precision|
+|Low power consuption|
+|Rotating speed 60 rpm|
+|Voltage 6V|
+|vacumm torque 0.1 kg/cm|
+
 **Crazy wheel**
 
-To make the robot statically stable.
-
 <img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/hardware/rueda_loca.jpeg" width=300> 
+
+To make the robot statically stable.
 
 **Joystick**
 
 <img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/hardware/joystick.jpeg" width=300> 
 
+|Characteristics |
+|--------|
+|2-Axis joystick |
+|4 large buttons |
+|2 small buttons |
+|Bluetooth |
+|I2C interface |
+|Power sitch to switch between 3.3 and 5V|
+
 **Velocity controler L298N**
 
 <img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/hardware/control_vel.jpg" width=300> 
 
+|Characteristics|
+|----------------|
+|2 input pins for motor A|
+|2 input pins for motor B|
+|2 output pins for motor A|
+|2 output pins for motor B|
+|Maximum motor supply voltage 46V|
+|Maximum motor supply current 2A|
+
 **Esp 32**
 
 <img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/hardware/esp32.png" width=300> 
+
+|Characteristics|
+|----------------|
+|Wi-FI / Bluetooth|
+|34 GPIO |
+| I2C|
+|SPI|
+
 
 # Software
