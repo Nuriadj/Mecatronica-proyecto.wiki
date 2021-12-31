@@ -56,7 +56,7 @@ Final one:
 - Change somethings to make the 3D printing easier. For example the part which connect the left nema to the arm was modified to make it smaller.
 - We also edited the base to make an easy way to mount the arm on the chassis.
 
-Here we leave you the .stl file so you can have a look on it.
+Here we leave you the [MeArm.stl](https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/Designs/Components/MeArm/MeArm.stl) file so you can have a look on it.
 
 ## Assembly
 <img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/despiece_arm.png" width="800">  
@@ -197,6 +197,8 @@ We started designing an optimized parallel gripper which ends in this design:
 Then two make an other example of gripper for other applicaton, we designed a paletizer gripper:  
 <br>
 <img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/paletizadora.png" width="800">
+
+[paletizer_griper.stl](https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/Designs/Components/pinza_pallet/pinza_pallet.stl)
 
 ## Assembly
 <img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/despiece_gripper_exp.png" width="400">
