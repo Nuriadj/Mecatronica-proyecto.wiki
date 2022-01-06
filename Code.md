@@ -53,3 +53,16 @@ The code for the wheels, we used logic gates to apply a combination of 7th and 8
 <img align="center" src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/codigo/wheels.png" width="800">
 
 The code for the clamp is a bistable to change the state (opened or closed) of the clamp. When mounting the clamp it may be necessary to adjust the frequencies or the position of the stepper to get the correct angles. 
+
+# Arduino code 
+
+As explained before, here we have a higher level code that doesn't needs to worry on how the hardware is connected. It only needs to know with the 8 bit code through SPI. 
+
+
+<img align="center" src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/codigo/arduino1.png" width="400">
+
+<img align="center" src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/codigo/arduino2.png" width="400">
+
+Here we have a test code for the robot, the microcontroller reads the buttons and joystick of the joystick funduino board and sends the corresponding code to the ffpga. 
+
+At this point, more complex programming can be done by the users of the URE!.
