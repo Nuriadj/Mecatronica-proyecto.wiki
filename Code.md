@@ -13,14 +13,23 @@ One of the main time killing problems in the programming of real robots is the d
 
 The 8 bit code is:
 1st bit - Open/Close the grip, changes it's state when a 1 is send. 
+
 2nd bit - Step the left servo motor.
+
 3rd bit - Change the direction of the left servo motor.
+
 4th bit - Step the right servo motor.
+
 5th bit - Change the direction of the right servo motor.
+
 6th bit - Moves forward the robot
+
 8th bit - Moves left the robot
+
 9th bit - Moves right the robot
+
 8 and 9 bit simultaneously moves the robot backwards.
+
 
 # The ffpga code
 
