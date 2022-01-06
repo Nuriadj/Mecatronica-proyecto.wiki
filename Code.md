@@ -31,6 +31,7 @@ The 8 bit code is:
 8 and 9 bit simultaneously moves the robot backwards.
 
 
+
 # The ffpga code
 
 <img align="center" src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/codigo/spi.png" width="200">
