@@ -9,6 +9,8 @@ The communication between the microcontroller (ESP-32) and the ffpga (Alhambra-I
 
 One of the main time killing problems in the programming of real robots is the debugging process when something doesn't work as expectly because a wire has snapped off. To overcome this problem we have designed an 8 bit communication that is showed in real time through the 8 leds of the ffpga board, this way we can fully check if there is a problem in the programming side or in the hardware side. 
 
+<img align="left" src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/codigo/led.png" width="200">
+
 The 8 bit code is:
 1st bit - Open/Close the grip, changes it's state when a 1 is send. 
 2nd bit - Step the left servo motor.
@@ -20,3 +22,24 @@ The 8 bit code is:
 9th bit - Moves right the robot
 8 and 9 bit simultaneously moves the robot backwards.
 
+# The ffpga code
+
+<img align="center" src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/codigo/spi.png" width="200">
+
+Here the ffpga receives 8 bit through SPI
+
+<img align="center" src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/codigo/debug.png" width="200">
+
+We connect each bit reacieved to it's corresponding led. 
+
+<img align="center" src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/codigo/stepper.png" width="200">
+
+The code for both steppers. 
+
+<img align="center" src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/codigo/wheels.png" width="200">
+
+The code for the wheels, we used logic gates to apply a combination of 7th and 8th led to move backward. If any other combination was sent, the wheels didn't move to avoid spurious movements. 
+
+<img align="center" src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/codigo/wheels.png" width="200">
+
+The code for the clamp is a bistable to change the state (opened or closed) of the clamp. When mounting the clamp it may be necessary to adjust the frequencies or the position of the stepper to get the correct angles. 
