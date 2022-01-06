@@ -34,22 +34,22 @@ The 8 bit code is:
 
 # The ffpga code
 
-<img align="center" src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/codigo/spi.png" width="200">
+<img align="center" src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/codigo/spi.png" width="800">
 
 Here the ffpga receives 8 bit through SPI
 
-<img align="center" src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/codigo/debug.png" width="200">
+<img align="center" src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/codigo/debug.png" width="800">
 
 We connect each bit reacieved to it's corresponding led. 
 
-<img align="center" src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/codigo/stepper.png" width="200">
+<img align="center" src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/codigo/stepper.png" width="800">
 
 The code for both steppers. 
 
-<img align="center" src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/codigo/wheels.png" width="200">
+<img align="center" src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/codigo/wheels.png" width="800">
 
 The code for the wheels, we used logic gates to apply a combination of 7th and 8th led to move backward. If any other combination was sent, the wheels didn't move to avoid spurious movements. 
 
-<img align="center" src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/codigo/wheels.png" width="200">
+<img align="center" src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/codigo/wheels.png" width="800">
 
 The code for the clamp is a bistable to change the state (opened or closed) of the clamp. When mounting the clamp it may be necessary to adjust the frequencies or the position of the stepper to get the correct angles. 
