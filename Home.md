@@ -20,4 +20,4 @@ The main idea was to make a three module robot composed of a chassis module, a s
 
 ![](https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/URE-multipleviews.png)
 
-
+In the following pages we can take a deeper look to the design ideas, the final result and the troubleshooting we had to do.
