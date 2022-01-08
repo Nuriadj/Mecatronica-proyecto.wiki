@@ -10,6 +10,8 @@ Here we you would have all the information about our robot URE 1.
 
 We have created a teleoperated robot whose movement can be controlled by external commands. It has an arm that will allow it to do pick and place operations.
 
+Link to the presentation of our robot, [URE 1](https://prezi.com/view/Bm3cqDeb2vrk12BJ2zVs/)
+
 ## Modular design
 
 ![](https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/URE-full.png)
@@ -19,4 +21,3 @@ The main idea was to make a three module robot composed of a chassis module, a s
 ![](https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/URE-multipleviews.png)
 
 
-Link to the presentation of our robot, [URE 1](https://prezi.com/view/Bm3cqDeb2vrk12BJ2zVs/)
