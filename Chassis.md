@@ -126,10 +126,8 @@ To make the robot statically stable.
 |SPI|
 
 
-# Software
-
 # Final Result
 
-With all this we where obtain a functional chassis, with all the ideas we has in mind. It is a really simple chassis but it has all the elements to make it more modular, we have the holes for the wires or for join new pieces, inner space distributed for each component and holes for ventilation.
+With all this we where obtain a functional chassis, with all the ideas we had in mind. It is a really simple chassis but it has all the elements to make it more modular, we have the holes for the wires or for join new pieces, inner space distributed for each component and holes for ventilation.
 
 Giving robustness to our final robot and a eficient way to move by it's surround.
