@@ -12,6 +12,11 @@ We have created a teleoperated robot whose movement can be controlled by externa
 
 ## Modular design
 
+![](https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/URE-full.gif)
+
 The main idea was to make a three module robot composed of a chassis module, a sensor module and an actuator module. Each one has been achieved with different functionalities in mind but primarily, with the idea of being easily swapped with other modules. 
+
+![](https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/URE-multipleviews.gif)
+
 
 Link to the presentation of our robot, [URE 1](https://prezi.com/view/Bm3cqDeb2vrk12BJ2zVs/)
