@@ -325,9 +325,6 @@ Finally here is our MeArm! After struggleing with the design, the components and
 <img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/robot_images/brazo_completo2.JPG" width="500">
 <img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/robot_images/pinza.JPG" width="400">
 <br><br>
-video of the result:
-
-As you can see in the video it's behaviour is not the best and has some errors. Anyway we were able to get a final complete result it which we learn so much.
 
 **Future Corrections**
 
