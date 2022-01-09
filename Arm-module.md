@@ -1,3 +1,5 @@
+#MeArm
+
 <img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/Wiki/MeArm.gif">  
 <br/><br/><br/>
 We want our design to be as complete as posible so we thought that implement a robotic arm on it would make it able to do more kind of tasks. It would expand the amount of aplications this robot can be programmed to do.  Also we had in mind that this arm has to be really simple so it could be an appropiate way of iniciating in the world of robotics arms.  
