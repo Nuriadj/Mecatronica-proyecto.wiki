@@ -39,7 +39,7 @@ The grip or other robot end effector is attached to the robot flange with its ow
 ## Wiring diagram
 
 ![](https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/assembly/arm-circuit.png)
-
+![](https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/assembly/bradboard.png)
 The arm diagram uses the same communication between the microcontroller and the ffpga, in this case the stepper motors are controlled using 2 driver a4988 modules (other stepper drivers may work fine or even better refer to their specs to wire) The steppers are powered with the same voltage that comes from the power supply, anything between 12-36v should work ok, although if you use 36v it needs to be powered independently of the converter board. 
 
 The ms1,ms2,ms3 pins are used for the microstepping, directly connecting those to the or the microcontroller and setting it to 1 or 0 can be done to control the resolution of the movements.
