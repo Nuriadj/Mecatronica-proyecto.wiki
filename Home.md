@@ -23,5 +23,7 @@ The main idea was to make a three module robot composed of a chassis module, a s
 The instructions to build the URE-1 can be seen here:
 [[Assembly Instructions|https://github.com/Nuriadj/Mecatronica-proyecto/wiki/Assembly-Instructions]]
 
+[[Link to the f3z designs |https://urjc-my.sharepoint.com/:f:/g/personal/ja_delgado_2018_alumnos_urjc_es/EqFhjayDtmRFpkMhwy05RIMB0N3mYz-JqZdU03joZdeAIA?e=Yxf83d]]
+
 
 In the following pages we can take a deeper look to the design ideas, the final result and the troubleshooting we had to do.
