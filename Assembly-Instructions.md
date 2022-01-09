@@ -23,6 +23,12 @@ If more power is needed, the N20 motors can work with 5.5-9v, more should also b
 
 # The sensor module
 
+The sensor is directly screwed to the 3d printed sensor support. 
+
+![](https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/assembly/sensor-circuit.png)
+* Different ml53L0x modules have different sizes, the support may need to be adjusted for other modules. 
+* Different ESP-32 may have different pinout, please refer to specs before following the diagram, the important thing is that the laser communicates to the esp-32 though SDA and SCL.
+
 # The arm module
 
 # Test
