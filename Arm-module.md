@@ -1,4 +1,4 @@
-#MeArm
+
 
 <img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/Wiki/MeArm.gif">  
 <br/><br/><br/>
