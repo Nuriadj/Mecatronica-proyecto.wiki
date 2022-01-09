@@ -1,5 +1,7 @@
 The assembly instructions are divided explaining each module individually and building it up at the end. If anyone doesn't need one or two modules, or want to modify one the don't used modules doesn't need to be assembled.
 
+Link to the f3z designs https://urjc-my.sharepoint.com/:f:/g/personal/ja_delgado_2018_alumnos_urjc_es/EqFhjayDtmRFpkMhwy05RIMB0N3mYz-JqZdU03joZdeAIA?e=Yxf83d
+
 # The chassis module
 ![](https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/assembly/chassis.png)
 The chassis module is made up of a box like base, its lid and two wheels that are directly attached to the N20 motor through a 3x5mm screw and 3mm nut for each wheel.
