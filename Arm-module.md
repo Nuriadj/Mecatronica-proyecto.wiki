@@ -70,7 +70,7 @@ Now that we have a finale version, let's explain how to assemble the arm once yo
 Need:
 * Nema motor
 * Arm base
-* 4 Screws of
+
 
 Fit the left nema into the base and fasten it to the base with screws.
 
@@ -91,7 +91,7 @@ Fit into the Nema the front center stick.
 Need:
 * Nema motor
 * Stick number 6 (Right motor stick).
-* 4 Screws of
+
 
 Fit the right motor stick to the Nema through the base. And screw the base to the nema, as you can see in the below pictures.
 
@@ -102,8 +102,6 @@ Fit the right motor stick to the Nema through the base. And screw the base to th
 
 Need:
 * Stick number 2 (Left stick).
-* 1 Screw of
-* 1 Nut of
 
 Join the new component by means of the screw mentioned in part Need.
 
@@ -114,8 +112,7 @@ Join the new component by means of the screw mentioned in part Need.
 Need:
 
 * Stick number 3 (Triangle stick).
-* 2 Screws of
-* 2 Nuts of
+
 
 Join the stick with the shape of a triangle to the center stick and the left stick needed in the step 4 as you can see below.
 
@@ -126,8 +123,7 @@ Join the stick with the shape of a triangle to the center stick and the left sti
 Need:
 
 * Stick number 4 (Large center stick).
-* 1 Screw
-* 1 Nut
+
 
 Set the large center stick between the two tiny arms of the center stick. Swcrew all with ____.
 
@@ -138,8 +134,7 @@ Set the large center stick between the two tiny arms of the center stick. Swcrew
 Need:
 
 * Stick number 5 (Left top stick).
-* 1 Screw of
-* 1 Nut of
+
 
 Screw the new component to the arm. Make sure it is positioned in the inner part of the triangle stick, same as the center stick is joined to the triangle stick.
 
@@ -150,8 +145,7 @@ Screw the new component to the arm. Make sure it is positioned in the inner part
 Need:
 
 * Stick number 7 (Right stick).
-* 2 Screws of
-* 2 Nuts of
+
 
 Attach the last missing component.
 
