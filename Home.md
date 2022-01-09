@@ -20,7 +20,7 @@ The main idea was to make a three module robot composed of a chassis module, a s
 
 ![](https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/URE-multipleviews.png)
 
-
+The instructions to build the URE-1 can be seen here:
 [[Assembly Instructions|https://github.com/Nuriadj/Mecatronica-proyecto/wiki/Assembly-Instructions]]
 
 
