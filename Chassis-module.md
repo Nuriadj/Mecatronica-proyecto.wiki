@@ -27,7 +27,7 @@ First we though about doing a chassis like a car chassis, with four wheels. But 
 Here we have the first sketch of the chassis with only two motorized whells. In order to make it more stable we added a crazy wheel, so it will have three points of support. Starting on this design we will able to develop it an make one more robust and functional.  
 <br>
 
-**Final Versio:**   
+**Final Version:**   
 
 
 <img src="https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/chassis.png" width=800>   
