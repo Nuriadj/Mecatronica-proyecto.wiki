@@ -31,6 +31,17 @@ The sensor is directly screwed to the 3d printed sensor support.
 
 # The arm module
 
-# Test
+![](https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/assembly/sensor-circuit.png)
+The arm is mounted using 7 6x15mm, 2 6x30mm screws and 8 6mm nylon nuts.
+
+The grip or other robot end effector is attached to the robot flange with its own threaded rod, it also have an hole in the center to pass some wires or 3mm air tubes.  
+
+# Test (Optional)
+
+For the test some buttons are needed, we did choose the Funduino joystick board but any bunch of buttons can be used to test the robot. As long as the buttons are connected to the ESP-32 the same or similar code can work.  
+
+If anything doesn't works properly, using the 8 LEDs with the 8 bit code can be useful to debug the problem.
 
 ##Time to code up!
+
+Now, if everything is working fine is time to start creating and testing some robot programming!
