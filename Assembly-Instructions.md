@@ -15,9 +15,11 @@ The boards are attaches to the board using a 3mm nut and 3x10mm screw (similar s
 
 ## Wiring diagram
 
+![](https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/assembly/chassis-circuit.png)
+This way, the spi master to output communication from ESP-32 to Alhambra II is done. We also have connected the N20 motors for the wheels and its driver. The 12v to 5v converter can have a power supply from 5-24v less voltage may work ok but it may work way too slow. if using a 3v power supply better to power the esp32 with the 3.3v pin.
+If more power is needed, the N20 motors can work with 5.5-9v, more should also be ok but best read the specs of your motors. 
 
-
-
+*Be careful, the Alhambra II needs to be powered using it's usb power supply connectors (any of the two of them). Don't power it using the vin pin as you would do in an arduino.
 
 # The sensor module
 
