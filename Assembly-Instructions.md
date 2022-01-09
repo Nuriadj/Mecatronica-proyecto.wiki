@@ -31,10 +31,18 @@ The sensor is directly screwed to the 3d printed sensor support.
 
 # The arm module
 
-![](https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/assembly/sensor-circuit.png)
+![](https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/assembly/arm.png)
 The arm is mounted using 7 6x15mm, 2 6x30mm screws and 8 6mm nylon nuts.
 
 The grip or other robot end effector is attached to the robot flange with its own threaded rod, it also have an hole in the center to pass some wires or 3mm air tubes.  
+
+## Wiring diagram
+
+![](https://github.com/Nuriadj/Mecatronica-proyecto/blob/main/bitacora/assembly/arm-circuit.png)
+
+The arm diagram uses the same communication between the microcontroller and the ffpga, in this case the stepper motors are controlled using 2 driver a4988 modules (other stepper drivers may work fine or even better refer to their specs to wire) The steppers are powered with the same voltage that comes from the power supply, anything between 12-36v should work ok, although if you use 36v it needs to be powered independently of the converter board. 
+
+The ms1,ms2,ms3 pins are used for the microstepping, directly connecting those to the or the microcontroller and setting it to 1 or 0 can be done to control the resolution of the movements.
 
 # Test (Optional)
 
